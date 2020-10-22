@@ -1,0 +1,1 @@
+In every chest you will find a common weapon and common armor. Depending on the rarity of the structure the chest is found in, you have a 25-100% chance of the weapon being unique instead, a 25-100% of the armor being unique instead and a 25-100% chance of also finding an artifact. You can configure these values, or disable this feature entirely.
