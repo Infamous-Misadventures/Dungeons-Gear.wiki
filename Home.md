@@ -1,1 +1,3 @@
-Welcome to the Dungeons-Gear wiki!
+This mod adds weapons, armors, artifacts and enchantments from Minecraft Dungeons to vanilla. If you aren't completely familiar with everything, here is a list of MCD items.
+
+You can find these items in survival in all vanilla chests as well as by trading with weaponsmiths, fletchers, armorers, leatherworkers and wandering traders. You can also add to the loot chests of other mods using the config file.
