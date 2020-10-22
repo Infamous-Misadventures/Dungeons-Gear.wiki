@@ -1,0 +1,5 @@
+Unique weapons will usually have a built-in level 1 enchantment that stacks, or for chance-based enchantments, gives an additional chance, when combined with the matching enchantment. For example, a Heartstealer with an additional Leeching III enchantment works as if you had a normal weapon with Leeching IV, while a Stormlander with an additional Thundering enchantment has two 30% chances to summon a lightning strike when attacking.
+
+Melee weapons have 250 durability, bows have 384 durability, crossbows have 326 durability, and artifacts have 64 durability. None of them are repairable, but can have Unbreaking and Mending applied on them. Armors have the same durability and basic protection level as Iron Armor.
+
+Anything that requires Souls in MCD instead uses XP to activate abilities. For example, the Corrupted Beacon consumes XP to fire high-damage beams and the Scythes yield you more XP from killing mobs.
