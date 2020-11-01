@@ -3,3 +3,5 @@ Unique weapons will usually have a built-in level 1 enchantment that stacks, or 
 Melee weapons by default have 250 durability, bows by default have 384 durability, crossbows by default have 326 durability, and artifacts by default have 64 durability. Armors by default have the same durability and basic protection level as Iron Armor.
 
 Anything that requires Souls in MCD instead uses XP to activate abilities. For example, the Corrupted Beacon consumes XP to fire high-damage beams and the Scythes yield you more XP from killing mobs.
+
+Jump abilities and enchantments that are jump-based require you to not have jumped in the past 3 seconds to activate them. If you have an armor that has "X% longer jump ability cooldown", then the required time can go up to 6 seconds. For the Dynamo enchantment, only the jumps you perform when your jump ability cooldown is finished count towards your Dynamo damage multiplier.
