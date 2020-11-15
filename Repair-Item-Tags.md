@@ -6,4 +6,17 @@
 
 **non_metal_armor_repair_items.json** is the tag for any item that can repair non-metal armors. By default, this is leather.
 
-To overwrite or add to these tags, create a datapack that has the path data/dungeons_gear/tags/items. In that items folder, create any JSON files with an identical name to the tag you want to overwrite or add to. Inside each JSON file at the top, put "replace:true" if you want to overwrite the tag completely, or "replace:false" if you just want to add items to the tag.
+To overwrite or add to these tags, create a datapack that has the path data/dungeons_gear/tags/items. In that items folder, create any JSON files with an identical name to the tag you want to overwrite or add to, and write your list of items. 
+
+Inside each JSON file at the top, put "replace:true" if you want to overwrite the tag completely, or "replace:false" if you just want to add items to the tag.
+
+Example, for metal_weapon_repair_items.json:
+
+```java
+{
+  "replace": true,
+  "values": [
+    "immersive_engineering:steel_ingot"
+  ]
+}
+```
