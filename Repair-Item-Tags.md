@@ -10,7 +10,7 @@ To overwrite or add to these tags, create a datapack that has the path data/dung
 
 Inside each JSON file at the top, put "replace:true" if you want to overwrite the tag completely, or "replace:false" if you just want to add items to the tag.
 
-Example, for metal_weapon_repair_items.json:
+Example, for _metal_weapon_repair_items.json_:
 
 ```java
 {
