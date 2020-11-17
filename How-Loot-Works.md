@@ -1,1 +1,3 @@
 In every chest you will find a common weapon and common armor. Depending on the rarity of the structure the chest is found in, you have a 25-100% chance of the weapon being unique instead, a 25-100% of the armor being unique instead and a 25-100% chance of also finding an artifact. You can configure these values, or disable this feature entirely.
+
+To add loot chests from other mods, go into the config and put in the namespace id of the chest’s loot table into any of the lists for common, uncommon, rare and super rare loot. For example, put “dungeoncrawl:chests” under rare loot to put rare loot in all Dungeon Crawl loot chests, or “dungeoncrawl:chests/treasure_room” to only put it in the treasure room chests.
