@@ -10,13 +10,23 @@ To overwrite or add to these tags, create a datapack that has the path data/dung
 
 Inside each JSON file at the top, put "replace:true" if you want to overwrite the tag completely, or "replace:false" if you just want to add items to the tag.
 
-Example, for _metal_weapon_repair_items.json_:
+Example, for _metal_weapon_repair_items.json_, with the goal of making the only item in the tag Immersive Engineering's Steel Ingot:
 
 ```java
 {
   "replace": true,
   "values": [
     "immersive_engineering:steel_ingot"
+  ]
+}
+```
+Alternatively, with the goal of making all modded steel ingots work:
+
+```java
+{
+  "replace": true,
+  "values": [
+    "#forge:ingots/steel"
   ]
 }
 ```
