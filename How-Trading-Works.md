@@ -4,4 +4,4 @@ In addition, you may shift right-click a Weaponsmith to salvage a common melee w
 
 The Wandering Trader will sell you a random artifact for 24 emeralds. You may also shift right-click them with an artifact to salvage it for 4-12 emeralds.
 
-You can disable both of these features entirely.
+These features are configurable in terms of the prices as well as the activation/deactivation of the trade changes.
