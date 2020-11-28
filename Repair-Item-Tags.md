@@ -20,7 +20,7 @@ Example, for _metal_weapon_repair_items.json_, with the goal of making the only 
   ]
 }
 ```
-Alternatively, with the goal of making all modded steel ingots work:
+Alternatively, with the goal of making any steel ingot one of the only acceptable repair items:
 
 ```java
 {
