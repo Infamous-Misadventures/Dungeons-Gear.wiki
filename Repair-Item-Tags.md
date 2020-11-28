@@ -30,3 +30,13 @@ Alternatively, with the goal of making any steel ingot one of the only acceptabl
   ]
 }
 ```
+
+And to add steel ingots to the existing list of valid repair items (with '#forge:ingots/iron" already included by default in the tag):
+```java
+{
+  "replace": false,
+  "values": [
+    "#forge:ingots/steel"
+  ]
+}
+```
