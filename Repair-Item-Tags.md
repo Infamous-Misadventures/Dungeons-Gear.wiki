@@ -1,10 +1,10 @@
-**artifact_repair_items.json** is the tag for any item that can repair an artifact. By default, this is the vanilla experience bottle.
+**artifact_repair_items.json** is the tag for any item that can repair an artifact. By default, this contains the vanilla experience bottle.
 
-**metal_weapon_repair_items.json** is the tag for any item that can repair (metal) melee weapons. By default, this is iron ingots.
+**metal_weapon_repair_items.json** is the tag for any item that can repair (metal) melee weapons. By default, this contains iron ingots.
 
-**metal_armor_repair_items.json** is the tag for any item that can repair metal armors. By default, this is iron ingots.
+**metal_armor_repair_items.json** is the tag for any item that can repair metal armors. By default, this contains iron ingots.
 
-**non_metal_armor_repair_items.json** is the tag for any item that can repair non-metal armors. By default, this is leather.
+**non_metal_armor_repair_items.json** is the tag for any item that can repair non-metal armors. By default, this contains leather.
 
 To overwrite or add to these tags, create a datapack that has the path data/dungeons_gear/tags/items. In that items folder, create any JSON files with an identical name to the tag you want to overwrite or add to, and write your list of items. 
 
@@ -20,7 +20,7 @@ Example, for _metal_weapon_repair_items.json_, with the goal of making the only 
   ]
 }
 ```
-Alternatively, with the goal of making any steel ingot one of the only acceptable repair items:
+Alternatively, with the goal of making any steel ingot the only acceptable type of repair item:
 
 ```java
 {
